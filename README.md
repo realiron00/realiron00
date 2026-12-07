@@ -159,7 +159,6 @@
 ![DB Browser for SQLite](https://img.shields.io/badge/DB%20Browser%20for%20SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![HxD](https://img.shields.io/badge/HxD-555555?style=flat-square)
 ![Process Explorer](https://img.shields.io/badge/Process%20Explorer-0078D4?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 
 **Platforms**
 
@@ -182,12 +181,22 @@
 
 ---
 
+## 🪪 Certificates
+
+| | 자격증 | 발급기관 | 취득일 |
+|:-:|---|---|:-:|
+| 💻 | **정보처리기능사** | 한국산업인력공단 | 2022.09 |
+| 📊 | **e-TEST Professionals 1급** | 한국창의인성교육연구원 | 2020.06 |
+| 🥋 | 태권도 1단 | 대한태권도협회 | 2021.05 |
+| 🚗 | 자동차운전면허 2종 보통 | 서울지방경찰청 | 2019.08 |
+
+---
+
 ## 📦 Repositories
 
 | 분류 | 저장소 |
 |---|---|
 | 🔐 **Cryptography** | [AES](https://github.com/realiron00/AES) · [RC6](https://github.com/realiron00/RC6) · [SIMON](https://github.com/realiron00/SIMON) · [Blowfish](https://github.com/realiron00/blowfish) · [TOTP](https://github.com/realiron00/TOTP) · [Hybrid_Protocol_AES](https://github.com/realiron00/Hybrid_Protocol_AES) · [autobahn](https://github.com/realiron00/autobahn) <sub>(큰정수 라이브러리)</sub> |
-| 🤖 **AI × Security** | [Steganography_CNN](https://github.com/realiron00/Steganography_CNN) <sub>— LSB 기반 이미지 스테가노그래피 판별 AI (2024 캡스톤디자인)</sub> |
 | 🦠 **Club / Malware** | [FaS](https://github.com/realiron00/FaS) <sub>— FaS 동아리 활동 기록</sub> · [fas_ran_2025](https://github.com/realiron00/fas_ran_2025) <sub>— 랜섬웨어 기본 실습</sub> |
 
 ---
